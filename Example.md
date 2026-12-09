@@ -50,3 +50,27 @@ void mouseWheel(MouseEvent event) {
     Game.mouseWheel(event);
 }
 ```
+
+## MainScene class
+```java
+import de.enwaffel.pge.*;
+import de.enwaffel.pge.particle.*;
+
+class MainScene extends Scene {
+
+    @Override
+    public void enable() {
+    }
+
+    @Override
+    public void step(float delta) {
+        super.step(delta);
+    }
+
+    @Override
+    public void disable() {
+    
+    }
+
+}
+```
